@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1017">
+  <meta name="description" content="Sehran Hyder's game development portfolio. Play Velocity City and Rift Run, explore Sehran’s game projects, and see photos from his Instagram.">
+  <title>Sehran Hyder — Game Developer</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preload" href="assets/barlow-condensed.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a href="#home" class="brand" aria-label="Sehran Hyder home">
+        <span class="brand-icon" aria-hidden="true">SH</span>
+        <span>SEHRAN<span class="brand-dot">.</span>DEV</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home">Lobby</a>
+        <a href="#projects">Projects</a>
+        <a href="#bio">Bio</a>
+        <a href="#arcade">Arcade</a>
+        <a href="#photos">Photos</a>
+        <a href="#connect">Socials</a>
+      </nav>
+      <div class="header-tools">
+        <button class="sound" type="button" aria-pressed="false" aria-label="Sound effects" title="Toggle sound effects">
+          <span class="sound-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="visually-hidden sound-label">Sound off</span>
+        </button>
+        <button class="menu-button" type="button" data-open-menu aria-haspopup="dialog" aria-keyshortcuts="K Control+k Meta+k">
+          <span class="menu-symbol" aria-hidden="true"></span> <span>Quick menu</span> <kbd aria-hidden="true">K</kbd>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="portal-art" aria-hidden="true">
+        <img src="assets/portal.webp" width="1450" height="967" alt="" fetchpriority="high">
+        <span class="portal-sparks"></span>
+      </div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label"><span class="indicator"></span> GAME DEVELOPER</p>
+          <h1 id="hero-title">Sehran<br>Hyder<span class="name-period">.</span></h1>
+          <p class="hero-description">I build browser games and interactive worlds.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore games <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="#bio">Player bio <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <button class="portal-launch" type="button" data-play aria-label="Enter the portal and play Rift Run">
+          <span class="portal-play" aria-hidden="true"><i class="play-icon"></i></span>
+          <span><strong>Enter the portal</strong><small>PLAY RIFT RUN</small></span>
+        </button>
+      </div>
+      <div class="hero-rail">
+        <div class="shell rail-inner">
+          <a href="#projects"><span aria-hidden="true">↓</span> GAME LIBRARY</a>
+          <a class="rail-velocity" href="velocity-city.html">PLAY VELOCITY CITY <span aria-hidden="true">↗</span></a>
+          <a href="#business">BUSINESS INQUIRIES <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell projects section-space" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow section-label"><span>01</span> / PROJECTS</p>
+          <h2 id="projects-title">Games &amp; projects<span class="accent">.</span></h2>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button type="button" aria-pressed="true" data-filter="all">All projects</button>
+          <button type="button" aria-pressed="false" data-filter="playable">Playable</button>
+          <button type="button" aria-pressed="false" data-filter="concept">Concepts</button>
+        </div>
+      </div>
+      <div class="project-grid">
+        <button class="project-card project-velocity" type="button" data-project="velocity" data-kind="playable" data-reveal>
+          <span class="card-art"><img src="assets/velocity.webp" width="800" height="450" alt="">
+            <span class="card-index" aria-hidden="true">01</span><span class="card-status"><i></i> FEATURED · PLAYABLE</span>
+          </span>
+          <span class="card-body">
+            <span class="card-category">OPEN-WORLD DRIVING</span>
+            <span class="card-name">Velocity City <span class="card-arrow" aria-hidden="true">↗</span></span>
+            <span class="card-description">Drive a coastal city with reworked handling, dynamic weather, and speed-trap challenges.</span>
+          </span>
+        </button>
+        <button class="project-card project-rift" type="button" data-project="rift" data-kind="playable" data-reveal>
+          <span class="card-art"><img src="assets/rift.webp" width="800" height="533" alt="">
+            <span class="card-index" aria-hidden="true">02</span><span class="card-status"><i></i> DEMO</span>
+          </span>
+          <span class="card-body">
+            <span class="card-category">ACTION ADVENTURE</span>
+            <span class="card-name">Riftbound <span class="card-arrow" aria-hidden="true">↗</span></span>
+            <span class="card-description">A descent into ancient ruins split by an unstable rift.</span>
+          </span>
+        </button>
+        <button class="project-card project-moss" type="button" data-project="moss" data-kind="concept" data-reveal>
+          <span class="card-art"><img src="assets/moss.webp" width="800" height="533" alt="">
+            <span class="card-index" aria-hidden="true">03</span><span class="card-status"><i></i> CONCEPT</span>
+          </span>
+          <span class="card-body">
+            <span class="card-category">PUZZLE PLATFORMER</span>
+            <span class="card-name">Moss &amp; Ember <span class="card-arrow" aria-hidden="true">↗</span></span>
+            <span class="card-description">A tiny forest wanderer carries a spark through the woods.</span>
+          </span>
+        </button>
+      </div>
+      <p class="visually-hidden" id="filter-status" role="status"></p>
+      <p class="library-note">Riftbound and Moss &amp; Ember are sample projects.</p>
+    </section>
+
+    <section class="bio region-band section-space" id="bio" aria-labelledby="bio-title">
+      <div class="shell bio-layout" data-reveal>
+        <div class="profile-copy">
+          <p class="eyebrow section-label"><span>02</span> / ABOUT</p>
+          <h2 id="bio-title">Player bio<span class="accent">.</span></h2>
+          <p class="bio-intro">Hey, I’m Sehran Hyder, a game developer and student from Kashmir, India.</p>
+          <p>I live in Srinagar, I’m from Ichgam village in Budgam, and I study at Delhi Public School Budgam. I build browser games like Velocity City, an open-world driving game you can play right here.</p>
+          <div class="bio-tabs" role="tablist" aria-label="Explore my background" data-tabs>
+            <button type="button" role="tab" id="bio-roots" aria-controls="bio-panel-roots" aria-selected="true">My roots</button>
+            <button type="button" role="tab" id="bio-home" aria-controls="bio-panel-home" aria-selected="false" tabindex="-1">Where I live</button>
+            <button type="button" role="tab" id="bio-school" aria-controls="bio-panel-school" aria-selected="false" tabindex="-1">School</button>
+          </div>
+          <div class="bio-panel" id="bio-panel-roots" role="tabpanel" aria-labelledby="bio-roots" tabindex="0">
+            <h3>Ichgam</h3><p>My village in Budgam, Kashmir.</p>
+          </div>
+          <div class="bio-panel" id="bio-panel-home" role="tabpanel" aria-labelledby="bio-home" tabindex="0" hidden>
+            <h3>Srinagar</h3><p>The city I call home in Kashmir, India.</p>
+          </div>
+          <div class="bio-panel" id="bio-panel-school" role="tabpanel" aria-labelledby="bio-school" tabindex="0" hidden>
+            <h3>Delhi Public School Budgam</h3><p>Where I study.</p>
+          </div>
+        </div>
+        <figure class="region-figure">
+          <img src="assets/kashmir-illustration.webp" width="1050" height="700" loading="lazy" alt="Pixel art of a mountain valley at dusk, with poplars, a lake, and distant lights.">
+          <figcaption><span class="indicator"></span> PIXEL ART INSPIRED BY KASHMIR</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell lab section-space" id="lab" aria-labelledby="lab-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow section-label"><span>03</span> / GAME DEVELOPMENT</p>
+          <h2 id="lab-title">Inside Velocity City<span class="accent">.</span></h2>
+        </div>
+        <a class="button secondary" href="velocity-city.html"><span class="play-icon" aria-hidden="true"></span> Launch game</a>
+      </div>
+      <div class="lab-layout" data-reveal>
+        <div class="lab-tabs" role="tablist" aria-label="Velocity City features" data-tabs>
+          <button type="button" role="tab" id="lab-drive" aria-controls="lab-panel-drive" aria-selected="true"><span>01</span><strong>Driving &amp; weather</strong><span aria-hidden="true">↗</span></button>
+          <button type="button" role="tab" id="lab-trap" aria-controls="lab-panel-trap" aria-selected="false" tabindex="-1"><span>02</span><strong>Speed trap</strong><span aria-hidden="true">↗</span></button>
+          <button type="button" role="tab" id="lab-settings" aria-controls="lab-panel-settings" aria-selected="false" tabindex="-1"><span>03</span><strong>Player settings</strong><span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="lab-content">
+          <article class="lab-panel" id="lab-panel-drive" role="tabpanel" aria-labelledby="lab-drive">
+            <button type="button" class="capture" data-capture data-caption="Free roam on a city boulevard" aria-label="Enlarge free-roam screenshot">
+              <img src="assets/velocity.webp" width="800" height="450" loading="lazy" alt="A red car on a wide boulevard between rows of tall buildings."><span aria-hidden="true">EXPAND ↗</span>
+            </button>
+            <div><h3>Driving &amp; weather</h3><p>Rain reduces grip and increases braking distance. After dark, headlights help you see the road ahead.</p></div>
+          </article>
+          <article class="lab-panel" id="lab-panel-trap" role="tabpanel" aria-labelledby="lab-trap" hidden>
+            <button type="button" class="capture" data-capture data-caption="A nighttime speed-trap run" aria-label="Enlarge speed-trap screenshot">
+              <img src="assets/velocity-drive.webp" width="1095" height="650" loading="lazy" alt="Nighttime driving with the speed trap route active and the dashboard reading 61 kilometers per hour."><span aria-hidden="true">EXPAND ↗</span>
+            </button>
+            <div><h3>Speed trap</h3><p>Start a speed trap from the pause menu and drive through the gold marker. Your personal best saves on your device.</p></div>
+          </article>
+          <article class="lab-panel" id="lab-panel-settings" role="tabpanel" aria-labelledby="lab-settings" hidden>
+            <button type="button" class="capture" data-capture data-caption="Velocity City settings" aria-label="Enlarge settings screenshot">
+              <img src="assets/velocity-settings.webp" width="1095" height="650" loading="lazy" alt="The Velocity City menu for render quality, sound, steering, units, and accessibility settings."><span aria-hidden="true">EXPAND ↗</span>
+            </button>
+            <div><h3>Player settings</h3><p>Adjust steering response, switch between km/h and mph, and reduce camera motion or visual effects.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell arcade section-space" id="arcade" aria-labelledby="arcade-title">
+      <div class="arcade-panel" data-reveal>
+        <div>
+          <p class="eyebrow section-label"><span>04</span> / ARCADE</p>
+          <h2 id="arcade-title">Rift Run<span class="accent">.</span></h2>
+          <p>Collect rift sparks and dodge falling shards in a quick browser game.</p>
+        </div>
+        <div class="arcade-actions">
+          <div class="arcade-record"><span>PERSONAL BEST</span><output id="arcade-record" aria-label="Rift Run personal best">000</output></div>
+          <button class="button primary" type="button" data-play><span class="play-icon" aria-hidden="true"></span> Play Rift Run</button>
+        </div>
+      </div>
+    </section>
+    <section class="photo-section section-space" id="photos" aria-labelledby="photos-title">
+      <div class="shell" data-reveal>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-label"><span>05</span> / INSTAGRAM</p>
+            <h2 id="photos-title">Photo gallery<span class="accent">.</span></h2>
+          </div>
+          <a class="button secondary" href="https://instagram.com/sehranhydr" target="_blank" rel="noopener noreferrer">@sehranhydr <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="photo-grid">
+          <figure>
+            <button type="button" class="capture" data-capture data-photo data-caption="Instagram · September 6, 2026" aria-label="Enlarge September Instagram photo">
+              <img src="assets/sehran-september.webp" width="506" height="640" loading="lazy" alt="Sehran in a red top, looking down beside a curtain."><span aria-hidden="true">EXPAND ↗</span>
+            </button>
+            <figcaption><time datetime="2026-09-06">SEPTEMBER 6, 2026</time><a href="https://www.instagram.com/sehranhydr/p/Dc8UGSeD4ul/" target="_blank" rel="noopener noreferrer">View post <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+          <figure>
+            <button type="button" class="capture" data-capture data-photo data-caption="Instagram · May 27, 2026" aria-label="Enlarge May Instagram photo">
+              <img src="assets/sehran-may.webp" width="640" height="640" loading="lazy" alt="Sehran in a white outfit, adjusting his sleeve in front of green foliage."><span aria-hidden="true">EXPAND ↗</span>
+            </button>
+            <figcaption><time datetime="2026-05-27">MAY 27, 2026</time><a href="https://www.instagram.com/sehranhydr/p/DY1dG8uk0A_/" target="_blank" rel="noopener noreferrer">View post <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="connect section-space" id="connect" aria-labelledby="connect-title">
+      <div class="shell" data-reveal>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-label"><span>06</span> / SOCIALS</p>
+            <h2 id="connect-title">Contact &amp; socials<span class="accent">.</span></h2>
+          </div>
+          <p>For business inquiries, contact me on Telegram.</p>
+        </div>
+        <div class="social-grid">
+          <article class="social-card instagram">
+            <div class="social-icon icon-instagram" aria-hidden="true"><i></i></div>
+            <h3>Instagram</h3>
+            <p>@sehranhydr</p>
+            <div class="social-actions">
+              <a class="button primary" href="https://instagram.com/sehranhydr" target="_blank" rel="noopener noreferrer">See photos <span aria-hidden="true">↗</span></a>
+              <button type="button" class="button secondary" data-copy="sehranhydr" aria-label="Copy Instagram username">Copy username</button>
+            </div>
+          </article>
+          <article class="social-card snapchat">
+            <div class="social-icon icon-snapchat" aria-hidden="true"><i></i></div>
+            <h3>Snapchat</h3>
+            <p>@sehran_hyderr</p>
+            <div class="social-actions">
+              <a class="button primary" href="https://snapchat.com/add/sehran_hyderr" target="_blank" rel="noopener noreferrer">Add me <span aria-hidden="true">↗</span></a>
+              <button type="button" class="button secondary" data-copy="sehran_hyderr" aria-label="Copy Snapchat username">Copy username</button>
+            </div>
+          </article>
+          <article class="social-card discord">
+            <div class="social-icon" aria-hidden="true"><span class="social-initial">D</span></div>
+            <h3>Discord</h3>
+            <p>Personal profile</p>
+            <div class="social-actions">
+              <a class="button primary" href="https://discord.com/users/1170644382593060899" target="_blank" rel="noopener noreferrer">Open profile <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="social-card telegram" id="business">
+            <div class="social-icon icon-telegram" aria-hidden="true"><i></i></div>
+            <h3>Telegram</h3>
+            <p>Business &amp; inquiries</p>
+            <div class="social-actions">
+              <a class="button primary" href="https://t.me/sehranhydr" target="_blank" rel="noopener noreferrer">Message me <span aria-hidden="true">↗</span></a>
+              <button type="button" class="button secondary" data-copy="sehranhydr" aria-label="Copy Telegram username">Copy username</button>
+            </div>
+          </article>
+        </div>
+        <p id="social-status" class="social-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a href="#home" class="brand" aria-label="Sehran Hyder home">
+        <span class="brand-icon" aria-hidden="true">SH</span>
+        <span>SEHRAN<span class="brand-dot">.</span>DEV</span>
+      </a>
+      <small class="copyright">© 2026 Sehran Hyder Agha. All rights reserved.</small>
+      <a class="back-to-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <nav class="chapter-nav" aria-label="Chapters">
+    <a href="#home" aria-label="Lobby"><span>00</span><small aria-hidden="true">Lobby</small></a>
+    <a href="#projects" aria-label="Game library"><span>01</span><small aria-hidden="true">Game library</small></a>
+    <a href="#bio" aria-label="Player bio"><span>02</span><small aria-hidden="true">Player bio</small></a>
+    <a href="#lab" aria-label="Inside Velocity City"><span>03</span><small aria-hidden="true">Inside Velocity City</small></a>
+    <a href="#arcade" aria-label="Rift Run arcade"><span>04</span><small aria-hidden="true">Rift Run arcade</small></a>
+    <a href="#photos" aria-label="Photo gallery"><span>05</span><small aria-hidden="true">Photo gallery</small></a>
+    <a href="#connect" aria-label="Socials"><span>06</span><small aria-hidden="true">Socials</small></a>
+  </nav>
+
+  <dialog id="quick-menu" class="dialog quick-menu" aria-labelledby="quick-title">
+    <div class="dialog-panel">
+      <div class="dialog-bar"><h2 id="quick-title">QUICK MENU</h2><form method="dialog"><button class="close-button" aria-label="Close quick menu">×</button></form></div>
+      <div class="quick-search">
+        <label class="visually-hidden" for="quick-query">Find a section or game</label>
+        <input id="quick-query" type="search" placeholder="Find a section or game…" autocomplete="off">
+      </div>
+      <div class="quick-results">
+        <nav aria-label="Jump to a section or game">
+          <a data-command href="#home"><span class="command-index">00</span><span>Lobby</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="#projects"><span class="command-index">01</span><span>Game library</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="#bio"><span class="command-index">02</span><span>Player bio</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="#lab"><span class="command-index">03</span><span>Inside Velocity City</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="#arcade"><span class="command-index">04</span><span>Rift Run arcade</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="#photos"><span class="command-index">05</span><span>Photo gallery</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="#connect"><span class="command-index">06</span><span>Socials</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="#business"><span class="command-index">↗</span><span>Business inquiries · Telegram</span><span aria-hidden="true">↗</span></a>
+          <a data-command href="velocity-city.html"><span class="command-index">▶</span><span>Play Velocity City</span><span aria-hidden="true">↗</span></a>
+          <button data-command data-quick-play type="button"><span class="command-index">▶</span><span>Play Rift Run</span><span aria-hidden="true">↗</span></button>
+        </nav>
+        <p id="quick-empty" role="status" hidden>No matching sections or games.</p>
+      </div>
+      <div class="quick-hints"><span><kbd>↑</kbd> <kbd>↓</kbd> Navigate</span><span><kbd>Enter</kbd> Open</span><span><kbd>Esc</kbd> Close</span></div>
+    </div>
+  </dialog>
+
+  <dialog id="capture-dialog" class="dialog capture-dialog" aria-labelledby="capture-title">
+    <div class="dialog-panel">
+      <div class="dialog-bar"><h2 id="capture-title">Image preview</h2><form method="dialog"><button class="close-button" aria-label="Close screenshot">×</button></form></div>
+      <img alt="">
+      <div class="photo-controls" hidden>
+        <button type="button" class="button secondary" data-photo-step="-1" aria-label="Previous photo">← Previous</button>
+        <span id="photo-count" aria-live="polite"></span>
+        <button type="button" class="button secondary" data-photo-step="1" aria-label="Next photo">Next →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="project-dialog" class="dialog" aria-labelledby="project-title">
+    <div class="dialog-panel">
+      <div class="dialog-bar"><span id="project-type"></span><form method="dialog"><button class="close-button" aria-label="Close project">×</button></form></div>
+      <img class="dialog-art" alt="" width="800" height="533">
+      <div class="dialog-copy">
+        <h2 id="project-title"></h2>
+        <p id="project-description"></p>
+        <p id="project-mechanic"></p>
+        <a class="button primary" id="project-launch" href="velocity-city.html" target="_blank" rel="noopener" hidden><span class="play-icon" aria-hidden="true"></span> Play Velocity City ↗</a>
+        <button class="button primary" type="button" data-play><span class="play-icon" aria-hidden="true"></span> Play Rift Run</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="game-dialog" class="dialog game-dialog" aria-labelledby="game-title">
+    <div class="dialog-panel">
+      <div class="dialog-bar"><h2 id="game-title">RIFT RUN</h2><form method="dialog"><button class="close-button" aria-label="Close arcade">×</button></form></div>
+      <div class="game-hud"><span>SCORE <output id="score">000</output></span><span>BEST <output id="best">000</output></span></div>
+      <div class="game-viewport">
+        <canvas width="480" height="240" tabindex="0" aria-label="Rift Run playfield" aria-describedby="game-instructions"></canvas>
+        <div class="game-overlay">
+          <strong id="game-message">Ready to run?</strong>
+          <button class="button primary" id="start-game" type="button"><span class="play-icon" aria-hidden="true"></span> <span>Start run</span></button>
+        </div>
+      </div>
+      <div class="game-controls">
+        <p id="game-instructions">Use <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> to move. Collect green sparks and dodge pink shards.</p>
+        <div class="move-controls">
+          <button type="button" data-move="left" aria-label="Move left">←</button>
+          <button type="button" data-move="right" aria-label="Move right">→</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+<script>
+(() => {
+"use strict";
+const bestKey = 'sehran-rift-run-best';
+const moveKeys = new Map([['arrowleft', -1], ['a', -1], ['arrowright', 1], ['d', 1]]);
+const playerY = 205;
+const sprite = [
+  '   gg   ',
+  '  gggg  ',
+  '  gddg  ',
+  '  dssd  ',
+  ' ygGGGy ',
+  '  GGGG  ',
+  '  GGGG  ',
+  '  gg gg '
+];
+const spriteColors = { g: '#476b53', d: '#11271f', s: '#aeff72', y: '#f3fa9a', G: '#7dab6d' };
+
+function storedBest() {
+  try {
+    return Math.max(0, Number(localStorage.getItem(bestKey)) || 0);
+  } catch {
+    return 0;
+  }
+}
+
+function setupArcade(dialog, tone) {
+  const canvas = dialog.querySelector('canvas');
+  const ctx = canvas.getContext('2d');
+  const { width, height } = canvas;
+  const overlay = dialog.querySelector('.game-overlay');
+  const message = dialog.querySelector('#game-message');
+  const startButton = dialog.querySelector('#start-game');
+  const scoreOutput = dialog.querySelector('#score');
+  const bestOutput = dialog.querySelector('#best');
+  const keys = new Set();
+  const heldButtons = new Map();
+  let best = storedBest();
+  let run;
+  let animation = 0;
+
+  function reset() {
+    run = {
+      state: 'idle',
+      player: width / 2,
+      seconds: 0,
+      time: 0,
+      points: 0,
+      score: 0,
+      nextShard: 0.6,
+      nextSpark: 1.2,
+      objects: []
+    };
+    updateScore();
+    draw();
+  }
+
+  function updateScore() {
+    scoreOutput.value = String(run.score).padStart(3, '0');
+    bestOutput.value = String(Math.max(best, run.score)).padStart(3, '0');
+  }
+
+  function showPrompt(text, buttonText) {
+    message.textContent = text;
+    startButton.lastElementChild.textContent = buttonText;
+    overlay.hidden = false;
+  }
+
+  function open() {
+    reset();
+    showPrompt('Ready to run?', 'Start run');
+    dialog.showModal();
+    startButton.focus();
+  }
+
+  function start() {
+    reset();
+    run.state = 'running';
+    overlay.hidden = true;
+    canvas.focus();
+    tone(620);
+    animation = requestAnimationFrame(frame);
+  }
+
+  function finish() {
+    run.state = 'finished';
+    if (run.score > best) {
+      best = run.score;
+      try {
+        localStorage.setItem(bestKey, String(best));
+      } catch {
+        // Keep the best score for this visit when storage is unavailable.
+      }
+    }
+    tone(140, 0.3);
+    showPrompt(`Run over · ${run.score} points`, 'Play again');
+    startButton.focus();
+  }
+
+  function spawn(kind, speed) {
+    run.objects.push({
+      kind,
+      speed,
+      x: 22 + Math.random() * (width - 44),
+      y: -12
+    });
+  }
+
+  function frame(now) {
+    if (run.state !== 'running' || !dialog.open) return;
+    const dt = run.time ? Math.min((now - run.time) / 1000, 0.045) : 0;
+    run.time = now;
+    run.seconds += dt;
+
+    const directions = [...keys].map((key) => moveKeys.get(key)).concat([...heldButtons.values()]);
+    const movement = Number(directions.includes(1)) - Number(directions.includes(-1));
+    run.player = Math.max(16, Math.min(width - 16, run.player + 250 * movement * dt));
+    const difficulty = Math.min(1, run.seconds / 30);
+    if (run.seconds >= run.nextShard) {
+      spawn('shard', 135 + difficulty * 130 + Math.random() * 30);
+      run.nextShard = run.seconds + 0.61 - difficulty * 0.31;
+    }
+    if (run.seconds >= run.nextSpark) {
+      spawn('spark', 105 + difficulty * 52);
+      run.nextSpark = run.seconds + 1.25;
+    }
+
+    let hit = false;
+    for (const item of run.objects) {
+      item.y += item.speed * dt;
+      const touching = Math.abs(item.x - run.player) < 15 && Math.abs(item.y - playerY) < 15;
+      if (!touching) continue;
+      if (item.kind === 'shard') hit = true;
+      else {
+        item.y = height + 20;
+        run.points += 15;
+        tone(780, 0.15);
+      }
+    }
+
+    run.objects = run.objects.filter((item) => item.y < height + 15);
+    const score = Math.floor(run.seconds * 4) + run.points;
+    if (score !== run.score) {
+      run.score = score;
+      updateScore();
+    }
+    draw();
+    if (hit) finish();
+    else animation = requestAnimationFrame(frame);
+  }
+
+  function draw() {
+    const gradient = ctx.createLinearGradient(0, 0, 0, height);
+    gradient.addColorStop(0, '#142d24');
+    gradient.addColorStop(1, '#080f0e');
+    ctx.fillStyle = gradient;
+    ctx.fillRect(0, 0, width, height);
+    for (let index = 0; index < 34; index += 1) {
+      const x = (index * 91 + 15) % width;
+      const y = (index * 53 + Math.floor(run.seconds * (13 + index % 5))) % height;
+      ctx.fillStyle = index % 5 ? '#325440' : '#79975b';
+      ctx.fillRect(x, y, 2, index % 5 ? 2 : 4);
+    }
+    ctx.fillStyle = '#294333';
+    for (let x = 15; x < width; x += 36) ctx.fillRect(x, 222, 18, 2);
+
+    for (const item of run.objects) {
+      const x = Math.round(item.x);
+      const y = Math.round(item.y);
+      if (item.kind === 'spark') {
+        ctx.fillStyle = '#466331';
+        ctx.fillRect(x - 7, y - 7, 14, 14);
+        ctx.fillStyle = '#c7ff75';
+        ctx.fillRect(x - 5, y - 2, 10, 4);
+        ctx.fillRect(x - 2, y - 5, 4, 10);
+      } else {
+        ctx.fillStyle = '#b5558e';
+        ctx.fillRect(x - 7, y - 6, 14, 10);
+        ctx.fillStyle = '#f4a1ce';
+        ctx.fillRect(x - 3, y - 8, 6, 15);
+        ctx.fillRect(x - 5, y - 10, 4, 5);
+      }
+    }
+
+    sprite.forEach((row, y) => [...row].forEach((pixel, x) => {
+      if (pixel === ' ') return;
+      ctx.fillStyle = spriteColors[pixel];
+      ctx.fillRect(Math.round(run.player) - 12 + x * 3, playerY - 12 + y * 3, 3, 3);
+    }));
+  }
+
+  function clearInput() {
+    keys.clear();
+    heldButtons.clear();
+  }
+
+  startButton.addEventListener('click', start);
+  window.addEventListener('keydown', (event) => {
+    const key = event.key.toLowerCase();
+    if (!dialog.open || run.state !== 'running' || !moveKeys.has(key) || event.altKey || event.metaKey || event.ctrlKey) return;
+    event.preventDefault();
+    keys.add(key);
+  });
+  window.addEventListener('keyup', (event) => keys.delete(event.key.toLowerCase()));
+  window.addEventListener('blur', clearInput);
+
+  for (const button of dialog.querySelectorAll('[data-move]')) {
+    button.addEventListener('pointerdown', (event) => {
+      if (event.button !== 0 || run.state !== 'running') return;
+      event.preventDefault();
+      button.setPointerCapture(event.pointerId);
+      heldButtons.set(event.pointerId, button.dataset.move === 'left' ? -1 : 1);
+    });
+    button.addEventListener('lostpointercapture', (event) => heldButtons.delete(event.pointerId));
+    button.addEventListener('click', (event) => {
+      if (event.detail || run.state !== 'running') return;
+      const step = button.dataset.move === 'left' ? -22 : 22;
+      run.player = Math.max(16, Math.min(width - 16, run.player + step));
+    });
+  }
+
+  dialog.addEventListener('close', () => {
+    cancelAnimationFrame(animation);
+    clearInput();
+  });
+  return { open, getBestScore: () => best };
+}
+
+
+const soundButton = document.querySelector('.sound');
+let audio;
+
+function tone(frequency, duration = 0.11) {
+  if (soundButton.getAttribute('aria-pressed') !== 'true') return;
+  const Audio = window.AudioContext || window.webkitAudioContext;
+  if (!Audio) return;
+  audio ??= new Audio();
+  if (audio.state === 'suspended') void audio.resume().catch(() => {});
+
+  const oscillator = audio.createOscillator();
+  const volume = audio.createGain();
+  oscillator.type = 'triangle';
+  oscillator.frequency.value = frequency;
+  volume.gain.setValueAtTime(0.085, audio.currentTime);
+  volume.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + duration);
+  oscillator.connect(volume).connect(audio.destination);
+  oscillator.start();
+  oscillator.stop(audio.currentTime + duration);
+}
+
+soundButton.addEventListener('click', () => {
+  const enabled = soundButton.getAttribute('aria-pressed') === 'false';
+  soundButton.setAttribute('aria-pressed', String(enabled));
+  soundButton.querySelector('.sound-label').textContent = enabled ? 'Sound on' : 'Sound off';
+  if (enabled) tone(540);
+});
+
+const projects = {
+  rift: {
+    title: 'Riftbound',
+    type: 'ACTION ADVENTURE / SAMPLE CONCEPT',
+    description: 'An action-adventure concept set beneath a ruined forest sanctuary. A rift opens new paths through the ruins and changes the threats on each side.',
+    mechanic: 'Rift Run is the arcade demo inspired by this setting. It uses the rift’s sparks and shards in a survival challenge.'
+  },
+  velocity: {
+    title: 'Velocity City',
+    type: 'OPEN-WORLD DRIVING / BUILD 12',
+    description: 'Explore a procedurally generated coastal city, earn credits on deliveries, and unlock cars in the garage. Build 12 reworks steering, wet-weather grip, and glancing collisions.',
+    mechanic: 'Set a personal best at the speed trap or play the Coastline Stories campaign. Use WASD or the arrow keys to drive and Esc to pause and open settings. Touch controls are available on mobile.'
+  },
+  moss: {
+    title: 'Moss & Ember',
+    type: 'PUZZLE PLATFORMER / SAMPLE CONCEPT',
+    description: 'A platforming concept about a small traveler keeping the last ember alive in a forest that’s growing cold.',
+    mechanic: 'Design idea: spend heat to open a path or save it to cross a colder stretch. Light nearby lanterns to restore the ember.'
+  }
+};
+
+const projectDialog = document.querySelector('#project-dialog');
+const gameDialog = document.querySelector('#game-dialog');
+const arcade = setupArcade(gameDialog, tone);
+const arcadeRecord = document.querySelector('#arcade-record');
+function refreshArcadeRecord() {
+  arcadeRecord.value = String(arcade.getBestScore()).padStart(3, '0');
+}
+refreshArcadeRecord();
+gameDialog.addEventListener('close', refreshArcadeRecord);
+
+document.querySelectorAll('[data-project]').forEach((card) => {
+  card.addEventListener('click', () => {
+    const id = card.dataset.project;
+    const project = projects[id];
+    projectDialog.querySelector('#project-title').textContent = project.title;
+    projectDialog.querySelector('#project-type').textContent = project.type;
+    projectDialog.querySelector('#project-description').textContent = project.description;
+    projectDialog.querySelector('#project-mechanic').textContent = project.mechanic;
+    projectDialog.querySelector('.dialog-art').src = 'assets/' + id + '.webp';
+    projectDialog.querySelector('[data-play]').hidden = id !== 'rift';
+    projectDialog.querySelector('#project-launch').hidden = id !== 'velocity';
+    projectDialog.showModal();
+    tone(380);
+  });
+});
+
+document.querySelectorAll('[data-play]').forEach((button) => {
+  button.addEventListener('click', () => {
+    arcade.open();
+    tone(440);
+  });
+});
+
+for (const dialog of [projectDialog, gameDialog]) {
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+}
+
+const chapterLinks = [...document.querySelectorAll('.chapter-nav a')];
+const chapters = chapterLinks.map(link => document.querySelector(link.hash));
+const navigation = [...document.querySelectorAll('.nav a, .chapter-nav a')];
+const progress = document.querySelector('.scroll-progress');
+const header = document.querySelector('.topbar');
+let pending = false;
+let activeChapter;
+
+function syncScroll() {
+  pending = false;
+  const range = document.documentElement.scrollHeight - window.innerHeight;
+  const offset = Math.max(0, window.scrollY);
+  progress.style.setProperty('--progress', range > 0 ? Math.min(1, offset / range) : 0);
+  const readingLine = window.innerHeight * 0.36;
+  let current = chapters[0];
+  for (const section of chapters) {
+    if (section.getBoundingClientRect().top <= readingLine) current = section;
+  }
+  if (range > 0 && offset >= range - 2) {
+    const anchor = chapters.find(section => '#' + section.id === window.location.hash);
+    current = anchor && anchor.getBoundingClientRect().top > header.offsetHeight + 20
+      ? anchor
+      : chapters.at(-1);
+  }
+  if (current !== activeChapter) {
+    activeChapter = current;
+    for (const link of navigation) {
+      if (link.hash === '#' + current.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+}
+
+function requestScrollSync() {
+  if (pending) return;
+  pending = true;
+  requestAnimationFrame(syncScroll);
+}
+
+window.addEventListener('scroll', requestScrollSync, { passive: true });
+window.addEventListener('resize', requestScrollSync);
+window.addEventListener('hashchange', requestScrollSync);
+window.addEventListener('load', requestScrollSync);
+syncScroll();
+
+const visible = new IntersectionObserver((entries, observer) => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    entry.target.classList.add('revealed');
+    observer.unobserve(entry.target);
+  }
+}, { threshold: 0.12 });
+
+document.querySelectorAll('[data-reveal]').forEach((section) => visible.observe(section));
+
+const cards = [...document.querySelectorAll('[data-project]')];
+const filters = [...document.querySelectorAll('[data-filter]')];
+const filterStatus = document.querySelector('#filter-status');
+for (const button of filters) {
+  button.addEventListener('click', () => {
+    for (const filter of filters) filter.setAttribute('aria-pressed', String(button === filter));
+    for (const card of cards) {
+      card.hidden = button.dataset.filter !== 'all' && card.dataset.kind !== button.dataset.filter;
+      if (!card.hidden) {
+        card.classList.remove('revealed');
+        visible.observe(card);
+      }
+    }
+    const count = cards.filter(card => !card.hidden).length;
+    filterStatus.textContent = count === 1 ? '1 project shown' : count + ' projects shown';
+    requestScrollSync();
+    tone(460);
+  });
+}
+
+// Each tab group shares keyboard navigation and uses the same transition.
+for (const group of document.querySelectorAll('[data-tabs]')) {
+  const tabs = [...group.querySelectorAll('[role="tab"]')];
+  function selectTab(selected) {
+    for (const tab of tabs) {
+      const isActive = tab === selected;
+      tab.setAttribute('aria-selected', String(isActive));
+      tab.tabIndex = isActive ? 0 : -1;
+      const panel = document.getElementById(tab.getAttribute('aria-controls'));
+      panel.hidden = !isActive;
+      if (isActive) {
+        panel.classList.remove('tab-entry');
+        requestAnimationFrame(() => panel.classList.add('tab-entry'));
+      }
+    }
+    requestScrollSync();
+  }
+  for (const [index, tab] of tabs.entries()) {
+    tab.addEventListener('click', () => selectTab(tab));
+    tab.addEventListener('keydown', (event) => {
+      const destinations = {
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        ArrowRight: (index + 1) % tabs.length,
+        Home: 0,
+        End: tabs.length - 1
+      };
+      if (!Object.hasOwn(destinations, event.key)) return;
+      event.preventDefault();
+      const destination = tabs[destinations[event.key]];
+      selectTab(destination);
+      destination.focus();
+    });
+  }
+}
+
+const captureDialog = document.querySelector('#capture-dialog');
+const photoButtons = [...document.querySelectorAll('[data-photo]')];
+const photoControls = captureDialog.querySelector('.photo-controls');
+let photoIndex = -1;
+
+function displayCapture(button) {
+  const source = button.querySelector('img');
+  const target = captureDialog.querySelector('img');
+  target.src = source.currentSrc || source.src;
+  target.alt = source.alt;
+  captureDialog.querySelector('#capture-title').textContent = button.dataset.caption;
+  photoIndex = photoButtons.indexOf(button);
+  captureDialog.classList.toggle('photo-dialog', photoIndex !== -1);
+  photoControls.hidden = photoIndex === -1;
+  if (photoIndex !== -1) {
+    captureDialog.querySelector('#photo-count').textContent = (photoIndex + 1) + ' / ' + photoButtons.length;
+  }
+}
+
+function stepPhoto(step) {
+  const index = (photoIndex + step + photoButtons.length) % photoButtons.length;
+  displayCapture(photoButtons[index]);
+}
+
+captureDialog.addEventListener('click', (event) => {
+  if (event.target === captureDialog) captureDialog.close();
+});
+captureDialog.addEventListener('keydown', (event) => {
+  if (photoIndex === -1 || !['ArrowLeft','ArrowRight'].includes(event.key)) return;
+  event.preventDefault();
+  stepPhoto(event.key === 'ArrowLeft' ? -1 : 1);
+});
+for (const button of photoControls.querySelectorAll('[data-photo-step]')) {
+  button.addEventListener('click', () => stepPhoto(Number(button.dataset.photoStep)));
+}
+for (const button of document.querySelectorAll('[data-capture]')) {
+  button.addEventListener('click', () => {
+    displayCapture(button);
+    captureDialog.showModal();
+    tone(380);
+  });
+}
+
+const socialStatus = document.querySelector('#social-status');
+for (const button of document.querySelectorAll('[data-copy]')) {
+  button.addEventListener('click', async () => {
+    const username = button.dataset.copy;
+    try {
+      await navigator.clipboard.writeText(username);
+      socialStatus.textContent = 'Copied @' + username;
+    } catch {
+      socialStatus.textContent = 'Username to copy: @' + username;
+    }
+  });
+}
+
+
+const quickMenu = document.querySelector('#quick-menu');
+const quickQuery = document.querySelector('#quick-query');
+const commands = [...quickMenu.querySelectorAll('[data-command]')];
+const quickEmpty = document.querySelector('#quick-empty');
+const openMenuButton = document.querySelector('[data-open-menu]');
+
+function filterCommands() {
+  const terms = quickQuery.value.toLowerCase().trim().split(/\s+/);
+  for (const item of commands) {
+    const label = item.children[1].textContent.toLowerCase();
+    item.hidden = !terms.every(term => label.includes(term));
+  }
+  quickEmpty.hidden = commands.some(item => !item.hidden);
+}
+
+function openQuickMenu() {
+  if (document.querySelector('dialog[open]')) return;
+  quickQuery.value = '';
+  filterCommands();
+  quickMenu.showModal();
+  quickQuery.focus();
+  tone(440);
+}
+
+openMenuButton.addEventListener('click', openQuickMenu);
+quickQuery.addEventListener('input', filterCommands);
+quickMenu.addEventListener('cancel', (event) => {
+  // A single Escape closes the menu even when the search field has text.
+  event.preventDefault();
+  quickMenu.close();
+});
+quickMenu.addEventListener('click', (event) => {
+  if (event.target === quickMenu) quickMenu.close();
+});
+quickMenu.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    quickMenu.close();
+    return;
+  }
+  const results = commands.filter(item => !item.hidden);
+  if (!results.length) return;
+  if (event.target === quickQuery && event.key === 'Enter') {
+    event.preventDefault();
+    results[0].click();
+  }
+  if (!['ArrowDown', 'ArrowUp'].includes(event.key)) return;
+  event.preventDefault();
+  const activeIndex = results.indexOf(document.activeElement);
+  const next = event.key === 'ArrowDown'
+    ? (activeIndex + 1) % results.length
+    : activeIndex <= 0 ? results.length - 1 : activeIndex - 1;
+  results[next].focus();
+});
+for (const command of commands) {
+  command.addEventListener('click', () => {
+    quickMenu.close();
+    if (command.hasAttribute('data-quick-play')) {
+      arcade.open();
+      return;
+    }
+    const anchor = command.getAttribute('href');
+    if (anchor.startsWith('#')) {
+      const target = document.querySelector(anchor + ' :is(h1,h2,h3)');
+      target.tabIndex = -1;
+      requestAnimationFrame(() => target.focus({ preventScroll: true }));
+    }
+  });
+}
+window.addEventListener('keydown', (event) => {
+  if (event.key.toLowerCase() !== 'k' || event.altKey || event.shiftKey || event.repeat
+    || event.target.closest?.('input, textarea, select, [contenteditable], dialog')
+    || document.querySelector('dialog[open]')) return;
+  event.preventDefault();
+  openQuickMenu();
+});
+
+const portal = document.querySelector('.hero');
+const canMovePortal = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+portal.addEventListener('pointermove', (event) => {
+  if (!canMovePortal.matches) return;
+  const { left, top, width, height } = portal.getBoundingClientRect();
+  portal.style.setProperty('--portal-x', ((event.clientX - left) / width - .5) * 20 + 'px');
+  portal.style.setProperty('--portal-y', ((event.clientY - top) / height - .5) * 14 + 'px');
+});
+portal.addEventListener('pointerleave', () => {
+  portal.style.removeProperty('--portal-x');
+  portal.style.removeProperty('--portal-y');
+});
+
+})();
+</script>
+</body>
+</html>
